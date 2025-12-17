@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sneha Patel | Medicinal Chemistry Researcher</title>
+
+<style>
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #0f4c75, #3282b8);
+    color: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+/* NAVBAR */
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #1b262c;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    padding: 14px 18px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #3282b8;
+}
+
+/* SECTIONS */
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.section-title {
+    font-size: 2rem;
+    color: #0f4c75;
+    margin-bottom: 20px;
+    border-left: 6px solid #3282b8;
+    padding-left: 10px;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* BUTTON */
+button {
+    background: #3282b8;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background: #0f4c75;
+}
+
+.highlight {
+    color: #3282b8;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: #1b262c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sneha Patel</h1>
+    <p>M.S. (Pharm.) Medicinal Chemistry | Research & Drug Discovery</p>
+    <br>
+    <button onclick="downloadResume()">Download Resume</button>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#research">Research</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+        <p>
+            I am pursuing <span class="highlight">M.S. (Pharm.) in Medicinal Chemistry</span>
+            from NIPER Ahmedabad (2023–2025) with a CGPA of <b>9.4</b>.
+            My interests include research & development, drug discovery,
+            analytical chemistry, quality assurance, and method development.
+        </p>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>M.S. (Pharm.) Medicinal Chemistry</h3>
+            <p>NIPER Ahmedabad (2023–2025)</p>
+            <p><b>CGPA:</b> 9.4</p>
+        </div>
+
+        <div class="card">
+            <h3>Bachelor of Pharmacy</h3>
+            <p>S.S.R. College of Pharmacy, SPPU</p>
+            <p><b>CGPA:</b> 8.364</p>
+        </div>
+
+        <div class="card">
+            <h3>Higher Secondary</h3>
+            <p>Govt. Higher Secondary School, Silvassa</p>
+            <p><b>Percentage:</b> 75%</p>
+        </div>
+
+        <div class="card">
+            <h3>Secondary Education</h3>
+            <p>Govt. High Secondary School, Silvassa</p>
+            <p><b>Percentage:</b> 75%</p>
+        </div>
+    </div>
+</section>
+
+<section id="research">
+    <h2 class="section-title">Research Project</h2>
+    <div class="card">
+        <h3>Metal-free Cyanomethylation of Quinoxalin-2(1H)-one</h3>
+        <p>
+            Metal-free, base-mediated cyanomethylation under mild conditions.
+            Compounds were purified and characterized using advanced
+            analytical techniques and molecular docking.
+        </p>
+        <ul>
+            <li>NMR, Mass Spectrometry</li>
+            <li>FT-IR, UV, HPLC</li>
+            <li>Molecular Docking (Binding Affinity Studies)</li>
+        </ul>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Laboratory Instruments</h3>
+            <ul>
+                <li>Rotavapor</li>
+                <li>Column Chromatography</li>
+                <li>HPLC, UV-VIS</li>
+                <li>NMR, Mass Analyzer</li>
+                <li>FT-IR, pH Meter</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Software</h3>
+            <ul>
+                <li>ChemDraw</li>
+                <li>AutoDock</li>
+                <li>Discovery Studio</li>
+                <li>Scifinder, Reaxys</li>
+                <li>Mendeley</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Soft Skills</h3>
+            <ul>
+                <li>Time Management</li>
+                <li>Critical Thinking</li>
+                <li>Fast Learner</li>
+                <li>Supportive Team Member</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Languages</h3>
+            <ul>
+                <li>English</li>
+                <li>Hindi</li>
+                <li>Gujarati</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Experience & Achievements</h2>
+    <div class="card">
+        <ul>
+            <li>Internship – AMN Life Science Pvt. Ltd. (Oct 2022)</li>
+            <li>Qualified NIPER-JEE 2023</li>
+            <li>Qualified GPAT 2023</li>
+            <li>Dr. Reddy’s Destination (M. Pharm Track)</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="card">
+        <p><b>Email:</b> sp979706@gmail.com</p>
+        <p><b>Phone:</b> +91 9099418404</p>
+        <p><b>Location:</b> Silvassa, Dadra & Nagar Haveli and Daman & Diu</p>
+        <br>
+        <button onclick="sayHello()">Say Hello 👋</button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Sneha Patel | Medicinal Chemistry Portfolio</p>
+</footer>
+
+<script>
+function sayHello() {
+    alert("Thank you for visiting my portfolio!\nI am open to research and collaboration.");
+}
+
+function downloadResume() {
+    alert("You can link your resume PDF here later.");
+}
+</script>
+
+</body>
+</html>
